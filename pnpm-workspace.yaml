@@ -1,0 +1,8 @@
+allowBuilds:
+  sharp: true
+  esbuild: true
+engineStrict: true
+minimumReleaseAgeExclude:
+  - '@fontsource-variable/cormorant-garamond@6.0.0'
+  - '@fontsource-variable/newsreader@6.0.0'
+  - '@fontsource-variable/atkinson-hyperlegible-next@6.0.0'
