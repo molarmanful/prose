@@ -36,6 +36,9 @@ export default defineConfig({
     tailwindcss(),
     sveltekit({
       adapter: adapter(),
+      paths: {
+        base: process.env.BASE_PATH ? `/${process.env.BASE_PATH}` : '',
+      },
     }),
   ],
 })
