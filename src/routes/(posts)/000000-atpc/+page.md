@@ -23,8 +23,8 @@ words to express themselves, inserting quips, responding with emotes and GIFs,
 etc. That's art, no? Perhaps a bit unproductive, but the way we choose to
 express ourselves is _everything_. It's how we signal self-identity; it's how we
 bond with others; it's how we develop trust and coordinate social structures. An
-entertaining storyteller keeps you hooked long enough to pass on a message, a
-moral, a piece of wisdom that might just save your life. Art is a large part of
+entertaining storyteller can keep you hooked long enough to pass on a message, a
+moral, a piece of wisdom that may someday save your life. Art is a large part of
 how We the Collective Human Race have survived and endured from time immemorial.
 
 In fact (hot take but it's really not a hot take) the act of controlling art is
