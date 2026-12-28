@@ -110,7 +110,7 @@ matcha store in its place._
     the wider art establishment surrounding the Salon remained overwhelmingly
     male-dominated.
 
-    Although the Impressionists were somewhat more accepting of women, societal
+    Sure, the Impressionists were somewhat more accepting of women; but societal
     expectations of women proved quite difficult to overcome. While their male
     counterparts painted cafés, dance halls, and brothels, women Impressionists
     mostly painted "proper" subject matter for a woman to paint in "proper"
@@ -127,10 +127,10 @@ matcha store in its place._
 
     Thanks to their indispensability, scribes enjoyed immense material and
     social benefits: reliable food, comfortable housing, and exclusive access to
-    some of the highest positions of power. Although the role of scribe was
-    typically passed down from father to son, this wasn't set in stone (pun
-    intended); although exceedingly rare, becoming a scribe was one of the few
-    ways for a boy of humble beginnings to climb the social hierarchy.
+    some of the highest positions of power. The role of scribe was typically
+    passed down from father to son, but this wasn't set in stone (pun intended);
+    though exceedingly rare, becoming a scribe was one of the few ways for a boy
+    of humble beginnings to climb the social hierarchy.
 
     Note, however, that although scribes were given opportunities to write as
     authors in their own right, the role of a scribe was largely one in service
