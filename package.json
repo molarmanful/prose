@@ -25,8 +25,6 @@
     "@mdsvex/plugin-code-blocks": "^0.1.0",
     "@mdsvex/plugin-external-links": "^0.1.0",
     "@mdsvex/plugin-figures": "^0.1.0",
-    "@mdsvex/plugin-page-data": "^0.1.0",
-    "@mdsvex/plugin-toc": "^0.1.0",
     "@molarmanful/fe-tools": "^0.6.2",
     "@sveltejs/adapter-static": "^4.0.1",
     "@sveltejs/enhanced-img": "^1.0.1",

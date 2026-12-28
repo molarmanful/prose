@@ -209,12 +209,6 @@ importers:
       '@mdsvex/plugin-figures':
         specifier: ^0.1.0
         version: 0.1.1(mdsvex@1.2.0(svelte@5.63.0(@typescript-eslint/types@8.77.0))(vite@8.4.6(jiti@2.7.0)(yaml@2.9.1)))(svelte@5.63.0(@typescript-eslint/types@8.77.0))
-      '@mdsvex/plugin-page-data':
-        specifier: ^0.1.0
-        version: 0.1.2(mdsvex@1.2.0(svelte@5.63.0(@typescript-eslint/types@8.77.0))(vite@8.4.6(jiti@2.7.0)(yaml@2.9.1)))
-      '@mdsvex/plugin-toc':
-        specifier: ^0.1.0
-        version: 0.1.2(mdsvex@1.2.0(svelte@5.63.0(@typescript-eslint/types@8.77.0))(vite@8.4.6(jiti@2.7.0)(yaml@2.9.1)))(svelte@5.63.0(@typescript-eslint/types@8.77.0))
       '@molarmanful/fe-tools':
         specifier: ^0.6.2
         version: 0.6.2(@eslint/js@10.0.1(eslint@10.17.0(jiti@2.7.0)))(@stylistic/eslint-plugin@6.1.1(eslint@10.17.0(jiti@2.7.0)))(eslint-config-flat-gitignore@2.4.0(eslint@10.17.0(jiti@2.7.0)))(eslint-flat-config-utils@3.2.0)(eslint-plugin-better-tailwindcss@4.12.0(eslint@10.17.0(jiti@2.7.0))(tailwindcss@4.3.5)(typescript@6.0.3))(eslint-plugin-perfectionist@5.14.0(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3))(eslint-plugin-regexp@3.3.3(eslint@10.17.0(jiti@2.7.0)))(eslint-plugin-svelte@3.24.1(eslint@10.17.0(jiti@2.7.0))(svelte@5.63.0(@typescript-eslint/types@8.77.0)))(eslint-plugin-unicorn@79.0.0(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.17.0(jiti@2.7.0))(typescript-eslint@8.77.0(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3))
@@ -599,17 +593,6 @@ packages:
     peerDependencies:
       mdsvex: ^1.0.0-next.2
       svelte: ^5.0.0
-
-  '@mdsvex/plugin-page-data@0.1.2':
-    resolution: {integrity: sha512-Xf8NtdNbE91gZLr59Ev/E7FbD89RTsBI8A8x/OnntNXTXT/uvZvrMS69qOkD9Cux9dgrcC1PA8LPgJUsR1aJWg==}
-    peerDependencies:
-      mdsvex: ^1.1.0
-
-  '@mdsvex/plugin-toc@0.1.2':
-    resolution: {integrity: sha512-phW4vfZ+AEQM1DCxKz4IEhXXWuTIaaVw5itVnCESb4hWJzZiRwguVYZSXqulDKpK3EP7ie4JC/1iwz6cQOWNhQ==}
-    peerDependencies:
-      mdsvex: ^1.1.0
-      svelte: ^5.20.0
 
   '@mdsvex/render@1.2.0':
     resolution: {integrity: sha512-tU2ye1bfQETBWuoUayhvslEp+NwLtCwHvIYmZpHAEcR7Vx/XHQ5MOnJ5hBKx4TPqBcLqeOAtZ1Gvx1AWM7w+eQ==}
@@ -2409,15 +2392,6 @@ snapshots:
       mdsvex: 1.2.0(svelte@5.63.0(@typescript-eslint/types@8.77.0))(vite@8.4.6(jiti@2.7.0)(yaml@2.9.1))
 
   '@mdsvex/plugin-figures@0.1.1(mdsvex@1.2.0(svelte@5.63.0(@typescript-eslint/types@8.77.0))(vite@8.4.6(jiti@2.7.0)(yaml@2.9.1)))(svelte@5.63.0(@typescript-eslint/types@8.77.0))':
-    dependencies:
-      mdsvex: 1.2.0(svelte@5.63.0(@typescript-eslint/types@8.77.0))(vite@8.4.6(jiti@2.7.0)(yaml@2.9.1))
-      svelte: 5.63.0(@typescript-eslint/types@8.77.0)
-
-  '@mdsvex/plugin-page-data@0.1.2(mdsvex@1.2.0(svelte@5.63.0(@typescript-eslint/types@8.77.0))(vite@8.4.6(jiti@2.7.0)(yaml@2.9.1)))':
-    dependencies:
-      mdsvex: 1.2.0(svelte@5.63.0(@typescript-eslint/types@8.77.0))(vite@8.4.6(jiti@2.7.0)(yaml@2.9.1))
-
-  '@mdsvex/plugin-toc@0.1.2(mdsvex@1.2.0(svelte@5.63.0(@typescript-eslint/types@8.77.0))(vite@8.4.6(jiti@2.7.0)(yaml@2.9.1)))(svelte@5.63.0(@typescript-eslint/types@8.77.0))':
     dependencies:
       mdsvex: 1.2.0(svelte@5.63.0(@typescript-eslint/types@8.77.0))(vite@8.4.6(jiti@2.7.0)(yaml@2.9.1))
       svelte: 5.63.0(@typescript-eslint/types@8.77.0)
