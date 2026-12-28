@@ -4,8 +4,6 @@ import { citations } from '@mdsvex/plugin-citations'
 import { code_blocks } from '@mdsvex/plugin-code-blocks'
 import { external_links } from '@mdsvex/plugin-external-links'
 import { figures } from '@mdsvex/plugin-figures'
-import { page_data } from '@mdsvex/plugin-page-data'
-import { toc } from '@mdsvex/plugin-toc'
 import adapter from '@sveltejs/adapter-static'
 import { enhancedImages } from '@sveltejs/enhanced-img'
 import { sveltekit } from '@sveltejs/kit/vite'
@@ -30,10 +28,8 @@ export default defineConfig({
         code_blocks(),
         figures(),
         anchors(),
-        toc(),
         external_links(),
         citations(),
-        page_data(),
       ],
     }),
     enhancedImages(),
