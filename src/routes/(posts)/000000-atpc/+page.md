@@ -64,11 +64,11 @@ pillage and burn the modern-day Library of Alexandria,[^10] only to then butcher
 language with some yee-yee ass post-trained equivalent of "she breasted boobily
 to the stairs" --- and people are expected to eat this shit up?
 
-The future is now, old man; Samlon Zuckerdei of the Lizard People dictates
-what's "cool."[^11] We shall, willingly or not, relinquish to these tech
+The future is now, old man;[^11] Samlon Zuckerdei of the Lizard People dictates
+what's "cool."[^12] We shall, willingly or not, relinquish to these tech
 companies the very means by which we think, feel, understand, _create_. But if
 you don't think, then what are you? There are people out there who have become
-little more than proxies for an LLM with a rectal logo[^12] to spew whatever the
+little more than proxies for an LLM with a rectal logo[^13] to spew whatever the
 agenda of the week is, and We the Freethinkers of the Glorious United Empire of
 the Free World are expected to just accept this?
 
@@ -76,7 +76,7 @@ All this is to say that my favorite kind of art is the kind that I enjoy not
 just because "ooo pwetty flowers," but also because it forces me to think AND
 feel AND understand what the artist thought and felt and understood. I care
 about what YOU the human have to say, not some oligarch's toy robot that
-demonstrates its "superintelligence" by calling itself "Mecha-Hitler."[^13] I
+demonstrates its "superintelligence" by calling itself "Mecha-Hitler."[^14] I
 care way more about the prompt than I do about the output, because that raw,
 measly prompt you typed into the chat box was the final moment YOU the human
 expressed yourself before surrendering to the machine.
@@ -89,22 +89,25 @@ matcha store in its place._
 ## Footnotes
 
 [^1]: ![Painting depicting the Paris Salon](./salon.jpg?enhanced&imgSizes=1)
-    _Charles X Distributing Awards to Artists_, François Joseph Heim, 1827. For
-    much of its history, the Salon was exclusively for members of the French
+    _Charles X Distributing Awards to Artists_, François Joseph Heim, 1827.
+
+    For much of its history, the Salon was exclusively for members of the French
     Académie, a state-sanctioned and state-funded society for established
     artists. For the aspiring artist, exhibiting work at the Salon signified
     royal approval and could singlehandedly make or break your career.
 
 [^2]: ![An Impressionist painting](./cassatt.jpg?enhanced&imgSizes=1) _The
-    Boating Party_, Mary Cassatt, 1893/1894. Although women occasionally
-    featured in the Salon, the Académie limited women membership to four at a
-    time. Its 19th-century successor, the Académie des Beaux-Arts, admitted no
-    women. Furthermore, the École des Beaux-Arts --- the Académie's official art
-    school --- excluded women until 1897, making it near-impossible for women to
-    find formal training in the arts outside of private study.
+    Boating Party_, Mary Cassatt, 1893/1894.
+
+    Although women occasionally featured in the Salon, the Académie limited
+    women membership to four at a time. Its 19th-century successor, the Académie
+    des Beaux-Arts, admitted no women. Furthermore, the École des Beaux-Arts ---
+    the Académie's official art school --- excluded women until 1897, making it
+    near-impossible for women to find formal training in the arts outside of
+    private study.
 
     The Salon began accepting non-Académie artists towards the end of the 18th
-    century; women like Morisot and Cassatt were able to showcase their art at
+    century. Women like Morisot and Cassatt were able to showcase their art at
     the Salon before becoming some of the most prominent names in the burgeoning
     Impressionist movement. But the juries of the Salon remained all-male, and
     the wider art establishment surrounding the Salon remained overwhelmingly
@@ -117,13 +120,14 @@ matcha store in its place._
     settings for a woman to be.
 
 [^3]: ![The Rosetta Stone](./rosetta.jpg?enhanced&imgSizes=1) The Rosetta Stone,
-    from the rule of King Ptolemy V, 196 BC. It cannot be overstated just how
-    privileged Egypt's scribes were. Researchers estimate that ~1% of ancient
-    Egypt's population was literate; scribes controlled the flow of information
-    across the Egyptian state. Among many other jobs, they managed bureaucracy
-    for the royal court, coordinated logistics for the military, preserved
-    religious texts for the temples, and facilitated commerce for everyday
-    merchants.
+    from the rule of King Ptolemy V, 196 BC.
+
+    It cannot be overstated just how privileged Egypt's scribes were.
+    Researchers estimate that ~1% of ancient Egypt's population was literate;
+    scribes controlled the flow of information across the Egyptian state. Among
+    many other jobs, they managed bureaucracy for the royal court, coordinated
+    logistics for the military, preserved religious texts for the temples, and
+    facilitated commerce for everyday merchants.
 
     Thanks to their indispensability, scribes enjoyed immense material and
     social benefits: reliable food, comfortable housing, and exclusive access to
@@ -137,11 +141,39 @@ matcha store in its place._
     of religion and state. There was little room for personal interpretation
     outside the strictly established writing conventions.
 
-[^4]: TODO
+[^4]: ![A medici-funded fresco](./michelangelo.jpg?enhanced&imgSizes=1) _The
+    Last Judgment_, Michelangelo, 1536-1541.
 
-[^5]: TODO
+    TODO
 
-[^6]: TODO
+[^5]: ![A Futurist painting of Mussolini](./mussolini.jpg?enhanced&imgSizes=1)
+    _Aeroritratto di Mussolini aviatore_, Alfredo Ambrosi, 1930.
+
+    TODO
+
+[^6]: ![Program cover for the Degenerate Art Exhibition](./entartete.jpg?enhanced&imgSizes=1)
+    Exhibition guide for _Die Ausstellung "Entartete Kunst"_ (The Degenerate Art
+    Exhibition), 1937. On the cover is the lost sculpture _Der Neue Mensch_ by
+    Otto Freundlich, a Jewish artist and one of the first pioneers of abstract
+    art. Freundlich was murdered in 1943 at Majdanek concentration camp.
+
+    When Adolf Hitler and the Nazi Party rose to power in 1933, they immediately
+    set to work "cleansing" the culture of _Entartete Kunst_ ("degenerate art").
+    Modern art became their primary target; they burned books and purged
+    academia of artists they identified as "degenerate." The newly established
+    _Reichskulturkammer_ (Reich Culture Chamber), headed by Propaganda Minister
+    Joseph Goebbels, restricted membership on racial, political, and aesthetic
+    grounds. Those without RKK membership were banned from exhibiting, selling,
+    publishing, or teaching art.
+
+    Ironically, Goebbels himself and several other high-ranking Nazis were fans
+    of Expressionism and pushed to keep it from being classified as
+    "degenerate." This caused considerable infighting with more absolutist
+    members like Alfred Rosenberg until Hitler stepped in and expressed disgust
+    at _all_ modern art, irrespective of movement. Expressionist artist Emil
+    Nolde was himself an longtime member and staunch supporter of the Nazi
+    Party. Yet even his artwork was confiscated and displayed in the Degenerate
+    Art Exhibition, and he was expelled from the RKK in 1941.
 
 [^7]: TODO
 
@@ -156,3 +188,5 @@ matcha store in its place._
 [^12]: TODO
 
 [^13]: TODO
+
+[^14]: TODO
