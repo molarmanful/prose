@@ -183,9 +183,11 @@ matcha store in its place._
 
 [^10]: TODO
 
-[^11]: TODO
+[^11]: !["The future is now, old man" meme](./future.png?enhanced&imgSizes=1)
 
-[^12]: TODO
+[^12]: ![Tesla Cybertruck](./cybertruck.jpg?enhanced&imgSizes=1) No amount of
+    money could ever make me believe that this fascist deathcage is somehow
+    cool.
 
 [^13]: TODO
 
