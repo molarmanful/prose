@@ -171,9 +171,9 @@ matcha store in its place._
     "degenerate." This caused considerable infighting with more absolutist
     members like Alfred Rosenberg until Hitler stepped in and expressed disgust
     at _all_ modern art, irrespective of movement. Expressionist artist Emil
-    Nolde was himself an longtime member and staunch supporter of the Nazi
-    Party. Yet even his artwork was confiscated and displayed in the Degenerate
-    Art Exhibition, and he was expelled from the RKK in 1941.
+    Nolde was himself a longtime member and staunch supporter of the Nazi Party.
+    Yet even his artwork was confiscated and displayed in the Degenerate Art
+    Exhibition, and he was expelled from the RKK in 1941.
 
 [^7]: TODO
 
