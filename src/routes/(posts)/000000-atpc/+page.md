@@ -64,13 +64,14 @@ pillage and burn the modern-day Library of Alexandria,[^10] only to then butcher
 language with some yee-yee ass post-trained equivalent of "she breasted boobily
 to the stairs" --- and people are expected to eat this shit up?
 
-The future is now, old man;[^11] Samlon Zuckerdei of the Lizard People dictates
-what's "cool."[^12] We shall, willingly or not, relinquish to these tech
-companies the very means by which we think, feel, understand, _create_. But if
-you don't think, then what are you? There are people out there who have become
-little more than proxies for an LLM with a rectal logo[^13] to spew whatever the
-agenda of the week is, and We the Freethinkers of the Glorious United Empire of
-the Free World are expected to just accept this?
+The future is now, old man;[^11] Samlon Zuckerdei of the Lizard People gets to
+dictate what's "cool."[^12] We can all be "cool" billionaire agentic
+orchestrators too! We just have to relinquish to these tech companies the very
+means by which we think, feel, understand, _create_. But if you don't think,
+then what are you? There are people out there who have become little more than
+proxies for an LLM with a rectal logo[^13] to spew whatever the agenda of the
+week is, and We the Freethinkers of the Glorious United Empire of the Free World
+are expected to just accept this?
 
 All this is to say that my favorite kind of art is the kind that I enjoy not
 just because "ooo pwetty flowers," but also because it forces me to think AND
@@ -173,7 +174,7 @@ matcha store in its place._
     at _all_ modern art, irrespective of movement. Expressionist artist Emil
     Nolde was himself a longtime member and staunch supporter of the Nazi Party.
     Yet even his artwork was confiscated and displayed in the Degenerate Art
-    Exhibition, and he was expelled from the RKK in 1941.
+    Exhibition, and he was later expelled from the RKK in 1941.
 
 [^7]: TODO
 
